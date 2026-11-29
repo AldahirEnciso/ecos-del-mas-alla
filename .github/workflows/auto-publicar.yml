@@ -6,26 +6,53 @@ on:
     - cron: '15 */4 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+# Principio de mínimo privilegio: cero permisos globales
+permissions: {}
+
+concurrency:
+  group: publicar-blog-ecos
+  cancel-in-progress: false
 
 jobs:
   sincronizar-y-publicar:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Sincronizar RSS de YouTube y regenerar blog estático
+      - name: Sincronizar RSS de YouTube, generar sitio SEO y notificar buscadores
         env:
           SITE_URL: https://aldahirenciso.github.io/ecos-del-mas-alla
           PING_INDEXNOW: '1'
+          PING_WEBSUB: '1'
         run: python scripts/build_site.py
+
+      - name: Auditoría anti-secretos antes de publicar
+        run: |
+          python - << 'PY'
+          import pathlib, re, sys
+          pat = re.compile(r'(ghp_[A-Za-z0-9]{20,}|AIza[0-9A-Za-z\-_]{25,}|sk_[A-Za-z0-9]{20,}|BEGIN (RSA|EC|OPENSSH) PRIVATE KEY)')
+          for p in pathlib.Path('.').rglob('*'):
+              if '.git' in p.parts or not p.is_file():
+                  continue
+              try:
+                  txt = p.read_text(encoding='utf-8', errors='ignore')
+              except Exception:
+                  continue
+              if pat.search(txt):
+                  print(f'BLOQUEADO: posible secreto detectado en {p}')
+                  sys.exit(1)
+          print('Auditoria anti-secretos: LIMPIO')
+          PY
 
       - name: Publicar cambios si hubo estrenos nuevos
         run: |

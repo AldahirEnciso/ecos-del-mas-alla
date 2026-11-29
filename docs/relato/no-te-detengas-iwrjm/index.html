@@ -3,11 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src &#x27;self&#x27; https://i.ytimg.com https://i1.ytimg.com https://i2.ytimg.com https://i3.ytimg.com https://i4.ytimg.com data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>no te detengas | Ecos del más allá</title>
   <meta name="description" content="Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.">
   <link rel="canonical" href="https://aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/">
   <link rel="alternate" type="application/rss+xml" title="Ecos del más allá RSS" href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="Ecos del más allá Atom" href="https://aldahirenciso.github.io/ecos-del-mas-alla/atom.xml">
   <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Ecos del más allá">
   <meta property="og:title" content="no te detengas | Ecos del más allá">
   <meta property="og:description" content="Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.">
@@ -41,25 +45,22 @@ a { color: inherit; text-decoration: none; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 header.top {
   position: sticky; top: 0; z-index: 40;
-  background: rgba(5,8,15,0.92); backdrop-filter: blur(10px);
+  background: rgba(5,8,15,0.94); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
 .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
 .brand-title { font-family: 'Oswald', sans-serif; letter-spacing: 0.16em; font-size: 1.2rem; font-weight: 700; text-transform: uppercase; }
-.nav-links { display: flex; gap: 18px; align-items: center; font-size: 0.88rem; color: var(--muted); flex-wrap: wrap; }
+.nav-links { display: flex; gap: 16px; align-items: center; font-size: 0.86rem; color: var(--muted); flex-wrap: wrap; }
 .nav-links a:hover { color: #fff; }
 .btn-yt {
   background: var(--accent); color: #fff !important; font-weight: 700;
-  padding: 8px 16px; border-radius: 6px; font-size: 0.85rem; letter-spacing: 0.04em;
+  padding: 8px 16px; border-radius: 6px; font-size: 0.84rem; letter-spacing: 0.04em;
   display: inline-flex; align-items: center; gap: 6px; transition: opacity .2s;
 }
 .btn-yt:hover { opacity: 0.9; }
-.hero {
-  padding: 54px 0 36px; border-bottom: 1px solid var(--border);
-  text-align: center;
-}
+.hero { padding: 54px 0 36px; border-bottom: 1px solid var(--border); text-align: center; }
 .kicker {
   display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em;
   text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
@@ -67,7 +68,7 @@ header.top {
 }
 h1, h2, h3 { font-family: 'Oswald', sans-serif; line-height: 1.18; letter-spacing: 0.02em; }
 .hero h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); margin-bottom: 12px; text-transform: uppercase; }
-.hero p { max-width: 680px; margin: 0 auto 24px; color: var(--muted); font-size: 1rem; }
+.hero p { max-width: 700px; margin: 0 auto 24px; color: var(--muted); font-size: 1rem; }
 .search-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; max-width: 640px; margin: 0 auto 22px; }
 .search-input {
   flex: 1; min-width: 240px; background: var(--surface); border: 1px solid var(--border);
@@ -116,21 +117,26 @@ h1, h2, h3 { font-family: 'Oswald', sans-serif; line-height: 1.18; letter-spacin
 .share-bar { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 28px; }
 .share-btn { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); padding: 8px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
 .share-btn:hover { border-color: var(--accent); color: #fff; }
-.toc-box { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 18px 20px; margin-bottom: 28px; }
-.toc-box h3 { font-size: 1.05rem; margin-bottom: 10px; text-transform: uppercase; }
+.toc-box, .faq-box { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 18px 20px; margin: 26px 0; }
+.toc-box h3, .faq-box h3 { font-size: 1.1rem; margin-bottom: 12px; text-transform: uppercase; }
 .toc-list { list-style: none; display: grid; gap: 6px; font-size: 0.92rem; }
 .toc-list a { color: var(--text); display: flex; gap: 10px; }
 .toc-list a:hover { color: var(--accent); }
 .toc-ts { color: var(--accent); font-weight: 700; font-family: monospace; }
+.faq-item { margin-bottom: 14px; }
+.faq-item strong { display: block; color: #fff; margin-bottom: 4px; }
+.faq-item p { color: var(--muted); font-size: 0.92rem; }
 .prose { font-size: 1.02rem; color: #dbe3f0; }
 .prose h2 { font-size: 1.55rem; color: #fff; margin: 34px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); text-transform: uppercase; }
 .prose p { margin-bottom: 16px; }
-.tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
-.tag { font-size: 0.78rem; color: var(--muted); background: var(--surface); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; }
-footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 32px 0; color: var(--muted); font-size: 0.84rem; }
+.tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+.tag { font-size: 0.78rem; color: var(--muted); background: var(--surface); border: 1px solid var(--border); padding: 5px 11px; border-radius: 999px; }
+.tag:hover { border-color: var(--accent); color: #fff; }
+footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 34px 0; color: var(--muted); font-size: 0.84rem; }
 .foot-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+.foot-topics { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "no te detengas", "description": "Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.", "datePublished": "2026-02-03T04:11:02+00:00", "author": {"@type": "Organization", "name": "Ecos del más allá"}, "publisher": {"@type": "Organization", "name": "Ecos del más allá"}, "image": "https://i.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg", "mainEntityOfPage": "https://aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/"}, {"@type": "VideoObject", "name": "no te detengas", "description": "Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.", "thumbnailUrl": ["https://i.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg", "https://i2.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg"], "uploadDate": "2026-02-03T04:11:02+00:00", "embedUrl": "https://www.youtube.com/embed/iWrjMuCMIYY", "contentUrl": "https://www.youtube.com/watch?v=iWrjMuCMIYY"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aldahirenciso.github.io/ecos-del-mas-alla/"}, {"@type": "ListItem", "position": 2, "name": "Reglas de las 3 AM", "item": "https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/reglas-3am/"}, {"@type": "ListItem", "position": 3, "name": "no te detengas", "item": "https://aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/"}]}, {"@type": "Article", "headline": "no te detengas", "description": "Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.", "datePublished": "2026-02-03T04:11:02+00:00", "author": {"@type": "Organization", "name": "Ecos del más allá", "url": "https://www.youtube.com/@ecosmasalla"}, "publisher": {"@type": "Organization", "name": "Ecos del más allá"}, "image": "https://i.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg", "mainEntityOfPage": "https://aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/"}, {"@type": "VideoObject", "name": "no te detengas", "description": "Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.", "thumbnailUrl": ["https://i.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg", "https://i2.ytimg.com/vi/iWrjMuCMIYY/hqdefault.jpg"], "uploadDate": "2026-02-03T04:11:02+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/iWrjMuCMIYY", "contentUrl": "https://www.youtube.com/watch?v=iWrjMuCMIYY"}]}</script>
 </head>
 <body>
   <header class="top">
@@ -144,9 +150,11 @@ footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 32px 0;
         <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/turnos-nocturnos/">Turnos</a>
         <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/carreteras/">Carreteras</a>
         <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/folclore-mexico/">Folclore</a>
-        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/reglas-3am/">Reglas 3 AM</a>
+        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/reglas-3am/">3 AM</a>
+        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/casas-y-objetos/">Casas</a>
+        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/categoria/terror-digital/">Digital</a>
         <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml">RSS</a>
-        <a class="btn-yt" href="https://www.youtube.com/@ecosmasalla?sub_confirmation=1" target="_blank" rel="noopener">Suscribirse en YouTube</a>
+        <a class="btn-yt" href="https://www.youtube.com/@ecosmasalla?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Suscribirse</a>
       </nav>
     </div>
   </header>
@@ -157,21 +165,21 @@ footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 32px 0;
     <div class="article-meta">
       <span class="kicker" style="margin:0;">Reglas de las 3 AM</span>
       <span>Publicado el 03 feb 2026</span>
-      <a href="https://www.youtube.com/watch?v=iWrjMuCMIYY" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">Ver directo en YouTube →</a>
+      <a href="https://www.youtube.com/watch?v=iWrjMuCMIYY" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:700;">Ver en YouTube →</a>
     </div>
     <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/iWrjMuCMIYY?rel=0" title="no te detengas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/iWrjMuCMIYY?rel=0" title="no te detengas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <div class="share-bar">
-      <a class="share-btn" href="https://api.whatsapp.com/send?text=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1%20https%3A//aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/" target="_blank" rel="noopener">Compartir en WhatsApp</a>
-      <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/" target="_blank" rel="noopener">Compartir en Facebook</a>
-      <a class="share-btn" href="https://twitter.com/intent/tweet?text=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1%20https%3A//aldahirenciso.github.io/ecos-del-mas-alla/relato/no-te-detengas-iwrjm/" target="_blank" rel="noopener">Compartir en X</a>
-      <a class="btn-yt" href="https://www.youtube.com/@ecosmasalla?sub_confirmation=1" target="_blank" rel="noopener">Suscribirse al canal</a>
+      <a class="share-btn" href="https://api.whatsapp.com/send?text=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1%20https%3A%2F%2Faldahirenciso.github.io%2Fecos-del-mas-alla%2Frelato%2Fno-te-detengas-iwrjm%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faldahirenciso.github.io%2Fecos-del-mas-alla%2Frelato%2Fno-te-detengas-iwrjm%2F" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1&url=https%3A%2F%2Faldahirenciso.github.io%2Fecos-del-mas-alla%2Frelato%2Fno-te-detengas-iwrjm%2F" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Faldahirenciso.github.io%2Fecos-del-mas-alla%2Frelato%2Fno-te-detengas-iwrjm%2F&text=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Faldahirenciso.github.io%2Fecos-del-mas-alla%2Frelato%2Fno-te-detengas-iwrjm%2F&title=no%20te%20detengas%20%E2%80%94%20Ecos%20del%20m%C3%A1s%20all%C3%A1" target="_blank" rel="noopener noreferrer">Reddit</a>
+      <button class="share-btn" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='Enlace copiado';">Copiar enlace</button>
     </div>
     
-    <div class="prose">
-      
-    </div>
+    <div class="prose"></div>
     
   </main>
   <section class="wrap" style="margin-top:46px;"><div class="section-hd"><h2>Más relatos para escuchar esta noche</h2></div><div class="grid">
@@ -219,13 +227,17 @@ footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 32px 0;
     </article></div></section>
 
   <footer>
-    <div class="wrap foot-inner">
-      <div><strong>Ecos del más allá</strong> · Archivo oficial de relatos nocturnos de terror y leyendas de México.</div>
-      <div>
-        <a href="https://www.youtube.com/@ecosmasalla" target="_blank" rel="noopener">YouTube (@ecosmasalla)</a> ·
-        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml">Feed RSS</a> ·
-        <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/sitemap.xml">Sitemap</a>
+    <div class="wrap">
+      <div class="foot-inner">
+        <div><strong>Ecos del más allá</strong> · Sitio estático oficial de relatos nocturnos de terror y leyendas de México.</div>
+        <div>
+          <a href="https://www.youtube.com/@ecosmasalla" target="_blank" rel="noopener noreferrer">YouTube (@ecosmasalla)</a> ·
+          <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml">RSS</a> ·
+          <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/atom.xml">Atom</a> ·
+          <a href="https://aldahirenciso.github.io/ecos-del-mas-alla/sitemap.xml">Sitemap</a>
+        </div>
       </div>
+      <div class="foot-topics"><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/duendes/">#duendes</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/morgue/">#morgue</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/carretera-57/">#carretera-57</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/3-am/">#3-am</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/llorona/">#llorona</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/nahuales/">#nahuales</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/veladores/">#veladores</a><a class="tag" href="https://aldahirenciso.github.io/ecos-del-mas-alla/temas/espejos/">#espejos</a></div>
     </div>
   </footer>
 </body>
