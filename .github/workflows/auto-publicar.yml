@@ -1,0 +1,40 @@
+name: Auto-publicar estrenos de YouTube en el Blog
+
+on:
+  schedule:
+    # Revisa el feed público oficial de YouTube cada 4 horas (sin API keys ni contraseñas)
+    - cron: '15 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar-y-publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sincronizar RSS de YouTube y regenerar blog estático
+        env:
+          SITE_URL: https://aldahirenciso.github.io/ecos-del-mas-alla
+          PING_INDEXNOW: '1'
+        run: python scripts/build_site.py
+
+      - name: Publicar cambios si hubo estrenos nuevos
+        run: |
+          git config user.name "Ecos del Más Allá Bot"
+          git config user.email "ecos-bot@users.noreply.github.com"
+          git add data/publicados.json docs/
+          if git diff --cached --quiet; then
+            echo "Sin estrenos nuevos desde la última revisión."
+          else
+            git commit -m "chore: auto-publicar nuevos estrenos de YouTube"
+            git push
+          fi
