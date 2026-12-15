@@ -27,16 +27,22 @@ CAT_POR_LARGO = {
     "04_reglas_de_las_3am_vol1": "reglas-3am",
     "05_casas_y_objetos_malditos_vol1": "casas-y-objetos",
     "06_terror_digital_y_grabaciones_vol1": "terror-digital",
+    "07_hospitales_y_clinicas_vol1": "turnos-nocturnos",
+    "08_hoteles_y_cuartos_prohibidos_vol1": "casas-y-objetos",
+    "09_bosques_y_campamentos_vol1": "folclore-mexico",
+    "10_metro_y_transporte_nocturno_vol1": "carreteras",
+    "11_llamadas_y_frecuencias_vol1": "terror-digital",
+    "12_3_grabaciones_reales_sin_explicacion": "terror-digital",
 }
 
 CAT_SHORTS = {}
 for cat, nums in {
-    "turnos-nocturnos": [5, 7, 12, 23, 28, 30, 35, 42, 44, 47, 53, 59, 64, 66, 78, 84, 86],
-    "carreteras": [6, 11, 17, 19, 21, 31, 36, 38, 39, 50, 57, 62, 68, 74, 76, 80, 87],
-    "folclore-mexico": [8, 9, 10, 13, 18, 20, 27, 29, 34, 41, 45, 48, 52, 69, 72, 75],
-    "reglas-3am": [1, 2, 3, 4, 15, 26, 43, 46, 56, 60, 61, 65, 77, 82, 89],
-    "casas-y-objetos": [24, 40, 49, 54, 55, 58, 63, 71, 73, 79, 81, 83, 85, 88, 91],
-    "terror-digital": [14, 16, 22, 25, 32, 33, 37, 51, 67, 70, 90],
+    "turnos-nocturnos": [5, 7, 12, 23, 28, 30, 35, 42, 44, 47, 53, 59, 64, 66, 78, 84, 86, 93, 106, 111, 119],
+    "carreteras": [6, 11, 17, 19, 21, 31, 36, 38, 39, 50, 57, 62, 68, 74, 76, 80, 87, 95, 100, 105, 110, 115, 120],
+    "folclore-mexico": [8, 9, 10, 13, 18, 20, 27, 29, 34, 41, 45, 48, 52, 69, 72, 75, 94, 97, 99, 103, 107, 112, 117],
+    "reglas-3am": [1, 2, 3, 4, 15, 26, 43, 46, 56, 60, 61, 65, 77, 82, 89, 92, 96, 98, 104, 108, 113, 116],
+    "casas-y-objetos": [24, 40, 49, 54, 55, 58, 63, 71, 73, 79, 81, 83, 85, 88, 91, 102, 114, 121],
+    "terror-digital": [14, 16, 22, 25, 32, 33, 37, 51, 67, 70, 90, 101, 109, 118],
 }.items():
     for n in nums:
         CAT_SHORTS[n] = cat
