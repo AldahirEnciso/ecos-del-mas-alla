@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:16:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:51:29 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Nunca sigas a un niño hacia el maizal</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-sigas-a-un-nino-hacia-el-maizal/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-sigas-a-un-nino-hacia-el-maizal/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:12 +0000</pubDate>
+      <category>Folclore de México</category>
+      <description>Cuando oscurece en el campo y ves una figura chiquita metiéndose entre la milpa alta llamándote por tu nombre, quédate en la casa.
+
+¿Has vivido algo inexplicable en el campo o rancho? Cuéntalo abajo.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #campo #leyendas</description>
+      <enclosure url="https://i.ytimg.com/vi/2yywflvPlNo/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>El piso 4 nunca se acaba de noche</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-piso-4-nunca-se-acaba-de-noche/</link>
@@ -695,15 +710,6 @@ Suscríbete a Ecos del más allá para relatos de terror nocturnos cada semana.
 
 #shorts #terror #historiadeterror #miedo</description>
       <enclosure url="https://i.ytimg.com/vi/HK3mpxloufI/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Está historia de Duendes NO TE DEJARA DORMIR !</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/esta-historia-de-duendes-no-te-dejara-dormir-2ovyb/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/esta-historia-de-duendes-no-te-dejara-dormir-2ovyb/</guid>
-      <pubDate>Thu, 12 Feb 2026 05:42:28 +0000</pubDate>
-      <category>Folclore de México</category>
-      <description>relatos de Duendes aterradores que no te dejarán dormir</description>
-      <enclosure url="https://i.ytimg.com/vi/2OVyBCf_8v8/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
