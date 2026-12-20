@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:36:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:07:57 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>La videollamada que se congeló sola</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-videollamada-que-se-congelo-sola/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-videollamada-que-se-congelo-sola/</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:37 +0000</pubDate>
+      <category>Terror digital</category>
+      <description>Hacía videollamada de madrugada con mi mejor amiga cuando mi imagen se congeló… pero la sombra detrás de mí siguió moviéndose.
+
+¿Te ha pasado algo raro en una videollamada de noche? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #videollamada #historiadeterror</description>
+      <enclosure url="https://i.ytimg.com/vi/UhAxrCjbMK8/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Alguien idéntico a ti tocó afuera</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/alguien-identico-a-ti-toco-afuera/</link>
@@ -691,21 +706,6 @@ Suscríbete a Ecos del más allá para relatos de terror nocturnos cada semana.
 
 #shorts #terror #historiadeterror #miedo</description>
       <enclosure url="https://i.ytimg.com/vi/dt4ASeuVtTs/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lo que ven los traileros en la 57</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-ven-los-traileros-en-la-57/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-ven-los-traileros-en-la-57/</guid>
-      <pubDate>Mon, 30 Nov 2026 02:00:38 +0000</pubDate>
-      <category>Carreteras y caminos</category>
-      <description>Si manejas de noche por la carretera 57 y ves a un niño solo pidiendo aventón en medio de la nada… acelera y no mires atrás.
-
-¿Has manejado de madrugada por carretera y viste algo inexplicable? Cuéntalo abajo.
-
-Suscríbete a Ecos del más allá para más relatos de traileros y carretera.
-
-#shorts #terror #traileros #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/dhAKczfviYk/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
