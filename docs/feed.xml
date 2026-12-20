@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:07:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:37:58 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Nunca pares si la neblina te rodea</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-pares-si-la-neblina-te-rodea/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-pares-si-la-neblina-te-rodea/</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:37 +0000</pubDate>
+      <category>Carreteras y caminos</category>
+      <description>En la carretera de La Rumorosa y tramos de sierra, los traileros dicen que si la neblina baja de golpe a las 3 AM y escuchas golpes en la cajuela, no frenes.
+
+¿Has manejado de noche entre neblina cerrada? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #carretera #neblina</description>
+      <enclosure url="https://i.ytimg.com/vi/k7TOuvzcR8Q/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La videollamada que se congeló sola</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-videollamada-que-se-congelo-sola/</link>
@@ -691,21 +706,6 @@ Suscríbete a Ecos del más allá para leyendas y relatos de terror.
 
 #shorts #terror #lallorona #leyendas</description>
       <enclosure url="https://i.ytimg.com/vi/cWL2D_0wUhQ/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Si tu perro ladra a la esquina, sal</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-tu-perro-ladra-a-la-esquina-sal/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-tu-perro-ladra-a-la-esquina-sal/</guid>
-      <pubDate>Tue, 01 Dec 2026 02:00:32 +0000</pubDate>
-      <category>Reglas de las 3 AM</category>
-      <description>Cuando tu perro se queda viendo una esquina vacía de madrugada y empieza a retroceder… no lo regañes. Escucha por qué.
-
-¿Tu mascota ha mirado alguna vez hacia la nada en la noche? Cuéntanos en los comentarios.
-
-Suscríbete a Ecos del más allá para relatos de terror nocturnos cada semana.
-
-#shorts #terror #historiadeterror #miedo</description>
-      <enclosure url="https://i.ytimg.com/vi/dt4ASeuVtTs/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
