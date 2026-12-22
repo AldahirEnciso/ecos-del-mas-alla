@@ -5,9 +5,22 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:11:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:41:58 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Si tu perro ladra al techo, sal</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-tu-perro-ladra-al-techo-sal/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-tu-perro-ladra-al-techo-sal/</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:22 +0000</pubDate>
+      <category>Carreteras y caminos</category>
+      <description>PATIO_CAM — 03:41 AM. Tu perro deja de ladrarle a la calle y se queda mirando hacia el techo de tu casa, completamente erizado. Al subir el audio de la cámara del jardín descubres que algo allá arriba sabe exactamente cómo suena tu voz.
+
+Si escucharas tu propia voz llamando a tu mascota desde la azotea de madrugada, ¿te atreverías a asomarte por la ventana?
+
+#terror #terroranalogico #perroterror #foundfootage #shorts #ecosdelmasalla</description>
+      <enclosure url="https://i.ytimg.com/vi/DdLDIvq5GE8/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nunca te quedes al final en un cine vacío</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-te-quedes-al-final-en-un-cine-vacio/</link>
@@ -693,21 +706,6 @@ Suscríbete a Ecos del más allá para relatos de terror mexicano.
 
 #shorts #terror #nahuales #historiadeterror</description>
       <enclosure url="https://i.ytimg.com/vi/r-7ym94c8GM/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El timbre de la habitación 408</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-timbre-de-la-habitacion-408/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-timbre-de-la-habitacion-408/</guid>
-      <pubDate>Sat, 05 Dec 2026 02:00:02 +0000</pubDate>
-      <category>Turnos nocturnos</category>
-      <description>Soy enfermera de turno nocturno y cada madrugada a las 3:14 suena el botón de emergencia de una habitación clausurada.
-
-¿Conoces alguna historia real de hospital de noche? Compártela en los comentarios.
-
-Suscríbete a Ecos del más allá para relatos de terror cada semana.
-
-#shorts #terror #hospital #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/iwUAkVvNf3Q/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
