@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:41:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:24:10 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Si sientes que alguien se sienta en tu cama</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-sientes-que-alguien-se-sienta-en-tu-cama/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-sientes-que-alguien-se-sienta-en-tu-cama/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:36 +0000</pubDate>
+      <category>Reglas de las 3 AM</category>
+      <description>Si duermes solo y a las 3 de la mañana sientes claramente cómo el borde del colchón se hunde junto a tus pies, mantén los ojos cerrados.
+
+¿Alguna vez sentiste que alguien se sentó en tu cama? Cuéntalo.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #3am #paralisisdelsueno</description>
+      <enclosure url="https://i.ytimg.com/vi/UPChlNW-6SY/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Si tu perro ladra al techo, sal</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-tu-perro-ladra-al-techo-sal/</link>
@@ -691,21 +706,6 @@ Suscríbete a Ecos del más allá para relatos de terror nocturnos cada semana.
 
 🎧 Recomendación</description>
       <enclosure url="https://i.ytimg.com/vi/5ARmsftu2ok/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El perro negro que te sigue de noche</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-perro-negro-que-te-sigue-de-noche/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-perro-negro-que-te-sigue-de-noche/</guid>
-      <pubDate>Sun, 06 Dec 2026 02:00:03 +0000</pubDate>
-      <category>Folclore de México</category>
-      <description>En los pueblos dicen que si un perro negro enorme y sin dueño te acompaña tres cuadras de noche, jamás le silbes ni lo mires.
-
-¿Conoces historias de nahuales o perros negros de madrugada? Cuéntalo abajo.
-
-Suscríbete a Ecos del más allá para relatos de terror mexicano.
-
-#shorts #terror #nahuales #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/r-7ym94c8GM/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
