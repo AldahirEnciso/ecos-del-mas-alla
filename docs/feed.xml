@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:24:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:31:41 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>La voz que guió a un bombero en el humo</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-voz-que-guio-a-un-bombero-en-el-humo/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-voz-que-guio-a-un-bombero-en-el-humo/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:07 +0000</pubDate>
+      <category>Turnos nocturnos</category>
+      <description>En un incendio nocturno donde nadie podía ver a un palmo, una niña de la mano sacó a dos bomberos antes de que colapsara el techo.
+
+¿Has oído historias inexplicables de rescatistas? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #bomberos #paranormal</description>
+      <enclosure url="https://i.ytimg.com/vi/vj1dv9VTPv0/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Si sientes que alguien se sienta en tu cama</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-sientes-que-alguien-se-sienta-en-tu-cama/</link>
@@ -695,17 +710,6 @@ Suscríbete a Ecos del más allá para relatos de terror nocturnos cada semana.
 
 #shorts #terror #historiadeterror #miedo</description>
       <enclosure url="https://i.ytimg.com/vi/3I4jL2mQ334/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>7 Reglas de la Madrugada que Jamás Debes Romper a las 3 AM | Terror Psicológico Nocturno</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/7-reglas-de-la-madrugada-que-jamas-debes-romper-a-las-3-am-terror-psicol/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/7-reglas-de-la-madrugada-que-jamas-debes-romper-a-las-3-am-terror-psicol/</guid>
-      <pubDate>Sun, 06 Dec 2026 03:00:35 +0000</pubDate>
-      <category>Reglas de las 3 AM</category>
-      <description>Tu recámara parece el lugar más seguro del mundo... hasta que el reloj marca las tres de la mañana y ocurre algo que no debería pasar dentro de tu propia casa. En esta compilación nocturna de Ecos del más allá reunimos 7 relatos extendidos de reglas de la madrugada: tres golpes en la ventana, el perro ladrando a la esquina, la voz de mamá desde la sala, mirar dos veces debajo de la cama, espejos frente a la cama, el colchón que se hunde y canicas en el techo.
-
-🎧 Recomendación</description>
-      <enclosure url="https://i.ytimg.com/vi/5ARmsftu2ok/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
