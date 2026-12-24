@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:27:00 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Lo que captó la cámara de mi tienda 24h</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-capto-la-camara-de-mi-tienda-24h/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-capto-la-camara-de-mi-tienda-24h/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:16 +0000</pubDate>
+      <category>Turnos nocturnos</category>
+      <description>Trabajando solo el turno nocturno de una tienda 24 horas sonó la campanita de la puerta… pero no entró nadie. Luego vi las cámaras.
+
+¿Has trabajado turno nocturno en tienda u Oxxo? Cuéntanos.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #turnonocturno #historiadeterror</description>
+      <enclosure url="https://i.ytimg.com/vi/rleigHuMFek/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nunca dejes una silla vacía frente a tu cama</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-dejes-una-silla-vacia-frente-a-tu-cama/</link>
@@ -693,21 +708,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #historiadeterror #miedo</description>
       <enclosure url="https://i.ytimg.com/vi/RujhyArU1es/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Por qué los duendes trenzan caballos</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/por-que-los-duendes-trenzan-caballos/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/por-que-los-duendes-trenzan-caballos/</guid>
-      <pubDate>Wed, 09 Dec 2026 02:00:21 +0000</pubDate>
-      <category>Folclore de México</category>
-      <description>En los ranchos de México, si un caballo amanece con trenzas imposibles de deshacer, nadie se acerca al corral de noche.
-
-¿En tu familia o pueblo han contado historias así? Cuéntalo abajo.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #duendes #folclore</description>
-      <enclosure url="https://i.ytimg.com/vi/aF5HtTcVZfY/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
