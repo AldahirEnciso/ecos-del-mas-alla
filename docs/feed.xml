@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:35:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:50:10 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Lo que escondía el sótano de mi abuela</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-escondia-el-sotano-de-mi-abuela/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-escondia-el-sotano-de-mi-abuela/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:05 +0000</pubDate>
+      <category>Casas y objetos malditos</category>
+      <description>Al vaciar la casa vieja de mi abuela encontramos una caja de madera amarrada con rosarios y rodeada de sal. Cometí el error de abrirla.
+
+¿Qué harías si encuentras algo así en una casa heredada? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #herencia #historiadeterror</description>
+      <enclosure url="https://i.ytimg.com/vi/wkzH1Wo9NbI/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Alguien vive en el cuarto cerrado</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/alguien-vive-en-el-cuarto-cerrado/</link>
@@ -697,21 +712,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #camaradebebe #historiadeterror</description>
       <enclosure url="https://i.ytimg.com/vi/HOKqt5aCe_Y/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>3 reglas si duermes solo esta noche</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/3-reglas-si-duermes-solo-esta-noche/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/3-reglas-si-duermes-solo-esta-noche/</guid>
-      <pubDate>Thu, 10 Dec 2026 21:00:27 +0000</pubDate>
-      <category>Reglas de las 3 AM</category>
-      <description>Si esta noche duermes completamente solo en casa, memoriza estas 3 reglas antes de apagar la luz.
-
-¿Cuál de estas tres te da más escalofrío? Cuéntalo abajo.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #reglas #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/FuQAcViG1rw/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
