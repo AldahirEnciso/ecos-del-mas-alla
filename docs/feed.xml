@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:50:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:19:01 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>El pasajero del vagón nocturno</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-pasajero-del-vagon-nocturno/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/el-pasajero-del-vagon-nocturno/</guid>
+      <pubDate>Thu, 24 Dec 2026 21:00:08 +0000</pubDate>
+      <category>Carreteras y caminos</category>
+      <description>En un viaje en tren de madrugada me senté frente a un hombre que no parpadeaba y me pidió que bajara en la siguiente parada.
+
+¿Te ha pasado viajar de noche con un desconocido inquietante? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #tren #historiadeterror</description>
+      <enclosure url="https://i.ytimg.com/vi/k8PfppmkjQo/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lo que escondía el sótano de mi abuela</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-escondia-el-sotano-de-mi-abuela/</link>
@@ -697,21 +712,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #elevador #historiadeterror</description>
       <enclosure url="https://i.ytimg.com/vi/kGFG3sfOwjU/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lo que vi en la cámara de mi bebé</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-vi-en-la-camara-de-mi-bebe/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-vi-en-la-camara-de-mi-bebe/</guid>
-      <pubDate>Fri, 11 Dec 2026 02:00:24 +0000</pubDate>
-      <category>Terror digital</category>
-      <description>A las 3:20 AM la cámara del monitor de mi bebé me envió alerta de movimiento. Cuando abrí la pantalla me helé por completo.
-
-¿Qué harías si ves algo así en tu monitor? Comenta.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #camaradebebe #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/HOKqt5aCe_Y/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
