@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:36:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:46:04 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Nunca recojas dinero en un cruce de caminos</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-recojas-dinero-en-un-cruce-de-caminos/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-recojas-dinero-en-un-cruce-de-caminos/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:21 +0000</pubDate>
+      <category>Folclore de México</category>
+      <description>Si encuentras monedas, un billete doblado o un muñeco en un cruce de cuatro esquinas de noche, pásale de largo sin tocarlo.
+
+¿Alguna vez has visto trabajos extraños en las esquinas? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #brujeria #leyendas</description>
+      <enclosure url="https://i.ytimg.com/vi/D-X1-YXEjno/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>No trabajes solo en el piso nueve</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/no-trabajes-solo-en-el-piso-nueve/</link>
@@ -695,21 +710,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #brujas #leyendas</description>
       <enclosure url="https://i.ytimg.com/vi/Lao3ITdAyzA/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La pasajera que bajó en el panteón</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-pasajera-que-bajo-en-el-panteon/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/la-pasajera-que-bajo-en-el-panteon/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:00:31 +0000</pubDate>
-      <category>Carreteras y caminos</category>
-      <description>Un taxista de turno nocturno subió a una joven empapada bajo la lluvia frente al panteón. El escalofrío llegó al mirar el retrovisor.
-
-¿Conoces alguna historia real de taxistas o choferes de noche? Comenta.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #taxista #historiadeterror</description>
-      <enclosure url="https://i.ytimg.com/vi/vwCWKBbRiyo/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
