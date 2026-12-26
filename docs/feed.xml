@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:46:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:07:22 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Lo que escuchó el conserje en la escuela</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-escucho-el-conserje-en-la-escuela/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/lo-que-escucho-el-conserje-en-la-escuela/</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:27 +0000</pubDate>
+      <category>Turnos nocturnos</category>
+      <description>Un conserje cerrando una primaria antigua a las 11 PM escuchó el ruido de bancas arrastrándose y una niña recitando la lista en un salón cerrado.
+
+¿Tu escuela tenía alguna leyenda de fantasmas? Cuéntala.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #escuela #historiadeterror</description>
+      <enclosure url="https://i.ytimg.com/vi/OLAIC0hxIvg/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nunca recojas dinero en un cruce de caminos</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-recojas-dinero-en-un-cruce-de-caminos/</link>
@@ -695,21 +710,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #metro #historiadeterror</description>
       <enclosure url="https://i.ytimg.com/vi/uUu1eC8EeAE/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Si una lechuza se para en tu techo</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-una-lechuza-se-para-en-tu-techo/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-una-lechuza-se-para-en-tu-techo/</guid>
-      <pubDate>Sun, 13 Dec 2026 02:00:09 +0000</pubDate>
-      <category>Folclore de México</category>
-      <description>En los pueblos de México dicen que si una lechuza enorme se posa en tu techo y chifla tres noches seguidas, jamás le avientes piedras.
-
-¿En tu rancho o ciudad cuentan historias de brujas lechuza? Comenta.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #brujas #leyendas</description>
-      <enclosure url="https://i.ytimg.com/vi/Lao3ITdAyzA/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
