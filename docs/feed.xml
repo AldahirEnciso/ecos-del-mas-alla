@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:40:16 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Huellas en la nieve que nunca salieron</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/huellas-en-la-nieve-que-nunca-salieron/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/huellas-en-la-nieve-que-nunca-salieron/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:00:37 +0000</pubDate>
+      <category>Reglas de las 3 AM</category>
+      <description>ARCH_1922 · Caso Real (Hinterkaifeck, Baviera). En marzo de 1922, el dueño de una granja aislada encontró huellas frescas en la nieve saliendo del bosque hacia su casa... pero ninguna regresaba. Alguien ya llevaba días viviendo sobre sus cabezas.
+
+Mira la crónica completa del caso Hinterkaifeck en nuestro documental largo del canal.
+
+Si oyeras pasos en tu ático y vieras pisadas que solo entran a tu casa, ¿subirías a revisar o saldrías de inmediato?
+
+#terror #casoreal #hinterk</description>
+      <enclosure url="https://i.ytimg.com/vi/VZhKfGjdkJM/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>3 reglas en casa de mi abuela al oscurecer</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/3-reglas-en-casa-de-mi-abuela-al-oscurecer/</link>
@@ -709,19 +724,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #brujas #mexico</description>
       <enclosure url="https://i.ytimg.com/vi/TA9sTXptLiw/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Alguien ya está dentro de tu auto</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/alguien-ya-esta-dentro-de-tu-auto/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/alguien-ya-esta-dentro-de-tu-auto/</guid>
-      <pubDate>Thu, 17 Dec 2026 04:00:26 +0000</pubDate>
-      <category>Carreteras y caminos</category>
-      <description>PKG_N3 — 01:52 AM. Bajas solo al nivel tres del estacionamiento subterráneo y ves la luz interior de tu coche encendida, aunque tus llaves siguen en tu bolsillo. El asiento parece vacío... hasta que los seguros caen solos.
-
-Si escucharas cerrarse los seguros desde adentro a esa hora, ¿correrías al elevador o tirarías las llaves?
-
-#terror #terroranalogico #foundfootage #miedo #shorts #ecosdelmasalla</description>
-      <enclosure url="https://i.ytimg.com/vi/3surQtp_JyA/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
