@@ -5,9 +5,24 @@
     <link>https://aldahirenciso.github.io/ecos-del-mas-alla/</link>
     <description>Relatos nocturnos de terror, folclore real de México, turnos de madrugada y leyendas urbanas.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:28:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:25:56 +0000</lastBuildDate>
     <atom:link href="https://aldahirenciso.github.io/ecos-del-mas-alla/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Jamás quites el candado del ático</title>
+      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/jamas-quites-el-candado-del-atico/</link>
+      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/jamas-quites-el-candado-del-atico/</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:01 +0000</pubDate>
+      <category>Casas y objetos malditos</category>
+      <description>El dueño anterior nos vendió la casa a mitad de precio con una sola advertencia: jamás quitar el candado de la trampilla del techo.
+
+¿Tú lo habrías abierto por curiosidad? Comenta.
+
+Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
+
+#shorts #terror #atico #casaembrujada</description>
+      <enclosure url="https://i.ytimg.com/vi/fWoD1vbvLCM/hqdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Si te llama tu propio número a las 3 AM</title>
       <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/si-te-llama-tu-propio-numero-a-las-3-am/</link>
@@ -719,21 +734,6 @@ Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM
 
 #shorts #terror #funeraria #historiadeterror</description>
       <enclosure url="https://i.ytimg.com/vi/FNrwapszyVQ/hqdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nunca sigas a un niño hacia el maizal</title>
-      <link>https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-sigas-a-un-nino-hacia-el-maizal/</link>
-      <guid isPermaLink="true">https://aldahirenciso.github.io/ecos-del-mas-alla/relato/nunca-sigas-a-un-nino-hacia-el-maizal/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:12 +0000</pubDate>
-      <category>Folclore de México</category>
-      <description>Cuando oscurece en el campo y ves una figura chiquita metiéndose entre la milpa alta llamándote por tu nombre, quédate en la casa.
-
-¿Has vivido algo inexplicable en el campo o rancho? Cuéntalo abajo.
-
-Suscríbete a Ecos del más allá · Nuevos Shorts todos los días a las 8:00 PM.
-
-#shorts #terror #campo #leyendas</description>
-      <enclosure url="https://i.ytimg.com/vi/2yywflvPlNo/hqdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
